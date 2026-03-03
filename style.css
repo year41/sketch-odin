@@ -7,6 +7,11 @@
 }
 
 .square {
-    border: solid;
+    border: solid rgb(0, 0, 0, 0.1);
     border-width: 1px 1px 0 0;
+}
+
+button {
+    padding: 2px 12px;
+    margin: 4px 4px;
 }
